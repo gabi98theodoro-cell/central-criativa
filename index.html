@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#542737">
+<title>Casa Vento · Central criativa</title>
+<style>
+:root{color-scheme:light;--bg:#faf6ef;--paper:#fffcf7;--ink:#312d29;--muted:#6e625d;--wine:#542737;--rose:#ebc7bb;--line:#ded5c9;--teal:#245a57;--gold:#94681c;--serif:"Baskervville",Georgia,serif;--sans:"DM Sans","Segoe UI",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--sans)}button,input,select,textarea{font:inherit;color:inherit}button,select,input[type=checkbox]{cursor:pointer}button{border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:8px 13px}button:hover{border-color:var(--wine)}:focus-visible{outline:3px solid #987019;outline-offset:3px}input,select,textarea{border:1px solid #bfb4ab;border-radius:6px;background:var(--paper);padding:8px 10px;max-width:100%}input[type=checkbox]{width:19px;height:19px;accent-color:var(--teal);flex:none}h1,h2,h3,p{margin:0}h1,h2,h3,.brand{font-family:var(--serif);font-weight:400}h1{font-size:clamp(36px,4.5vw,66px);line-height:1.03;letter-spacing:-.045em}h2{font-size:29px;letter-spacing:-.035em}h3{font-size:21px}small,.muted,.meta{color:var(--muted)}.meta{font-size:13px}.shell{width:min(1170px,94%);margin:auto}.mast{border-bottom:1px solid var(--line);background:var(--paper)}.mast .shell,.row,.spread{display:flex;align-items:center;gap:12px}.mast .shell{min-height:72px;justify-content:space-between}.brand{font-size:25px;letter-spacing:-.04em;display:flex;align-items:center;gap:12px}.mark{width:35px;height:35px;background:repeating-linear-gradient(45deg,var(--wine) 0 3px,transparent 3px 7px),var(--rose);border-radius:50% 50% 14% 50%}.mast small{font:11px var(--sans);font-weight:650;text-transform:uppercase;letter-spacing:.14em}.hero{background:var(--wine);color:#fff5e7;border-radius:16px;margin:22px 0 14px;position:relative;overflow:hidden;padding:32px 36px;isolation:isolate}.hero::after{content:"";position:absolute;z-index:-1;inset:0 0 0 68%;background-color:#d7ab97;background-image:repeating-linear-gradient(0deg,transparent 0 22px,#672b3e66 22px 37px,transparent 37px 43px,#54273799 43px 46px),repeating-linear-gradient(90deg,transparent 0 22px,#672b3e88 22px 37px,transparent 37px 43px,#54273799 43px 46px);transform:skew(-10deg) scale(1.12);transform-origin:bottom left}.kicker{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.19em}.hero h1{margin:6px 0 10px}.hero p{max-width:63%;color:#f2d7cf}.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);overflow:auto}.tabs button{background:transparent;border:0;border-radius:0;white-space:nowrap;color:var(--muted);padding:13px 16px;font-weight:600}.tabs button[aria-current=page]{color:var(--wine);box-shadow:inset 0 -3px var(--wine)}main{min-height:50vh;padding:24px 0 30px}.spread{justify-content:space-between;flex-wrap:wrap}.row{flex-wrap:wrap}.primary{background:var(--wine);border-color:var(--wine);color:white}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px;margin:0 0 24px}.card,.panel{background:var(--paper);border:1px solid var(--line);border-radius:12px}.card{padding:16px 18px;border-top:3px solid var(--accent,var(--wine))}.card strong{display:block;font-family:var(--serif);font-size:32px;font-weight:400;line-height:1.3}.card small{font-size:13px}.card progress{width:100%;height:6px;accent-color:var(--accent,var(--wine))}.panel{padding:20px;margin:14px 0}.board{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(235px,1fr);gap:16px;align-items:start}.board .panel{margin-top:12px}.side{background:#f1ebe0}.side p+p{margin-top:12px}.days{margin-top:14px}.day{border-top:1px solid var(--line);padding:12px 0}.dayhead{display:flex;align-items:baseline;gap:8px;margin-bottom:4px;font-weight:650}.date{color:var(--wine)}.task,.record{display:flex;gap:10px;align-items:center;padding:8px 0;overflow-wrap:anywhere}.task button,.actions button{font-size:13px;padding:4px 8px}.task label{display:flex;align-items:center;gap:9px;flex:1;cursor:pointer}.done{text-decoration:line-through;color:var(--muted)}.chip{font-size:11px;font-weight:650;padding:3px 7px;border-radius:4px;background:#f3dfda;color:#693044;white-space:nowrap}.short{background:#f6e6bf;color:#654b19}.shop{background:#dce9df;color:#245a46}.record{border-top:1px solid var(--line);justify-content:space-between;flex-wrap:wrap}.record:first-child{border-top:0}.record .summary{flex:1;min-width:175px}.record p{white-space:pre-line}.actions{display:flex;gap:6px}.empty{color:var(--muted);padding:15px 0}.toolrow{margin:12px 0}.footer{padding:16px 0 26px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.footer button{font-size:13px}.notice{color:#712737;font-weight:600}.notice:empty{display:none}dialog{width:min(485px,92vw);padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--paper);color:var(--ink);max-height:90vh}dialog::backdrop{background:#2d1b20aa}form{display:grid;gap:12px}form label{display:grid;gap:4px;font-size:14px}textarea{min-height:76px;resize:vertical}.split{margin:12px 0}.split>div{margin-bottom:10px}.foot-actions{margin-top:8px;justify-content:flex-end}.screen{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#toast{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);background:var(--wine);color:white;padding:8px 16px;border-radius:8px;z-index:5}#toast:empty{display:none}
+@media(max-width:760px){.shell{width:94%}.board{grid-template-columns:1fr}.hero{padding:24px}.hero::after{left:80%}.hero h1{max-width:78%}.hero p{max-width:74%}.tabs button{padding:11px}.mast small{display:none}.brand{font-size:23px}.cards{grid-template-columns:1fr 1fr}.panel{padding:14px}.task{flex-wrap:wrap}.task label{min-width:55%}.card{padding:12px}.brand .mark{width:24px;height:24px}.mast select{max-width:130px}.row{gap:7px}.board .panel{margin-bottom:0}}@media(prefers-reduced-motion:no-preference){button{transition:background .15s,color .15s}}
+</style></head>
+<body>
+<header class="mast"><div class="shell"><div class="brand"><span class="mark" aria-hidden="true"></span>Casa Vento <small>Ateliê &amp; conteúdo</small></div><label><span class="screen">Mês do planejamento</span><select id="month"></select></label></div></header>
+<div class="shell"><section class="hero"><div class="kicker">Caderno de trabalho · 2027</div><h1>Central criativa</h1><p id="hero-sub"></p></section><nav class="tabs" aria-label="Seções" id="tabs"></nav><p id="storage-warning" role="alert" class="notice"></p><main id="view"></main><footer class="spread footer"><span>Dados salvos neste navegador. Leve uma cópia para outro dispositivo.</span><div class="row"><button id="backup">Exportar dados</button><button id="restore">Restaurar cópia</button><input id="file" type="file" accept=".json,application/json" hidden></div></footer></div>
+<dialog id="editor"><form id="form"><h2 id="dialog-title"></h2><div id="fields" style="display:grid;gap:12px"></div><div class="row foot-actions"><button type="button" id="cancel">Cancelar</button><button class="primary">Salvar</button></div></form></dialog><div id="toast" role="status"></div>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const currency = n => Number(n).toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+const groups = ["YouTube longo","Vídeo curto","Casa Vento"];
+const stages = ["Pauta","Roteiro","Gravação","Edição","Agendado","Publicado"];
+const profiles = ["YouTube","Instagram pessoal","TikTok","Casa Vento"];
+const tabs = ["Agenda","Pautas e roteiros","Indicadores","Ateliê","Financeiro"];
+const storageKey = "casavento.centralcriativa.2027.v1";
+const months = Array.from({length:12},(_,i)=>new Date(2027,i,1).toLocaleString("pt-BR",{month:"long"}));
+const titleCase = s => s[0].toUpperCase()+s.slice(1);
+const dateText = date => date.slice(8)+"/"+date.slice(5,7);
+const localDate = (day) => new Date(day+"T12:00:00");
+const isoDay = d => [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-");
+const addDays = (d,n) => {const t = new Date(d);t.setDate(t.getDate()+n);return t};
+const stamp = new Date();
+let month = stamp.getFullYear()===2027?stamp.getMonth():0, week = 0, current = tabs[0], saveForm, toastTimer;
+const monthKey = () => "2027-"+String(month+1).padStart(2,"0");
+const byMonth = items => items.filter(x=>x.date.startsWith(monthKey()));
+const sortByDate = rows => [...rows].sort((a,b)=>a.date.localeCompare(b.date));
+const uid = () => crypto.randomUUID();
+const textField = (key,label,type="text",extra={})=>({key,label,type,...extra});
+const listField = (key,label,options)=>({key,label,type:"select",options});
+const quantity = (key,label,max=10000000)=>textField(key,label,"number",{min:0,max,step:1});
+const money = (key,label)=>textField(key,label,"number",{min:0.01,max:99999999,step:0.01});
+const dateField = textField("date","Data","date",{min:"2027-01-01",max:"2027-12-31"});
+const note = textField("note","Anotações","textarea",{optional:true});
+const fields = {
+ tasks:[dateField,textField("title","Título"),listField("project","Formato",groups),listField("stage","Etapa",stages),note],
+ ideas:[textField("title","Ideia"),listField("project","Formato",groups),textField("note","Roteiro, cenas e referências","textarea",{optional:true})],
+ metrics:[dateField,listField("profile","Perfil",profiles),quantity("audience","Total de inscritos ou seguidores"),quantity("views","Visualizações do mês até a data"),textField("hours","Horas públicas válidas no YouTube Studio (últimos 12 meses)","number",{optional:true,min:0,max:10000000,step:0.01})],
+ stock:[textField("title","Peça"),quantity("count","Unidades disponíveis"),textField("price","Preço unitário (R$)","number",{optional:true,min:0,max:99999999,step:.01}),note],
+ orders:[dateField,textField("title","Pedido ou referência da peça"),quantity("count","Quantidade"),listField("stage","Situação",["Recebido","Em produção","Embalado","Enviado","Entregue"]),note],
+ cash:[dateField,listField("project","Projeto",["Casa Vento","Conteúdo pessoal"]),listField("kind","Tipo",["Receita","Despesa"]),textField("title","Descrição"),money("amount","Valor (R$)")]
+};
+const labels={tasks:"entrega",ideas:"pauta",metrics:"medição",stock:"peça",orders:"pedido",cash:"lançamento"};
+const monthDefault = () => monthKey()+"-01";
+function seed(){
+ const data={version:1,tasks:[],ideas:[],metrics:[],stock:[],orders:[],cash:[]};
+ const weekly=[[2,0,"Vídeo longo da semana"],[2,1,"Corte 1 do vídeo longo"],[3,1,"Corte 2 do vídeo longo"],[4,1,"Corte 3 do vídeo longo"],[0,1,"Curto original de decoração"],[1,1,"Curto original de DIY"],[5,1,"Bastidores do ateliê"],[2,2,"História de uma peça"],[4,2,"Uma peça em uso"]];
+ for(let monday=new Date(2027,0,4,12);monday.getFullYear()===2027;monday=addDays(monday,7)){
+  for(const [offset,group,title] of weekly){
+   const date=isoDay(addDays(monday,offset));
+   if(date.startsWith("2027-"))data.tasks.push({id:date+"-"+group+"-"+title,date,title,project:groups[group],stage:stages[0],note:""});
+  }
+ }
+ for(const [i,title] of ["Como escolher quadros para sala e quarto","Coisas que eu mesma fiz e uso na decoração","Da primeira correntinha à mesa posta","Luz quente ou fria? O jeito mais fácil de escolher"].entries())
+  data.ideas.push({id:"idea-"+i,title,project:groups[i%3],note:""});
+ return data;
+}
+function validBackup(data){
+ if(!data||data.version!==1)return false;
+ return Object.entries(fields).every(([section,schema])=>{
+  const rows=data[section];if(!Array.isArray(rows)||rows.length>20000)return false;
+  const ids=new Set();
+  return rows.every(r=>{
+   if(!r||typeof r.id!=="string"||!r.id||ids.has(r.id))return false;
+   ids.add(r.id);
+   return schema.every(f=>{
+    const v=r[f.key];if(v===""&&f.optional)return true;
+    if(typeof v!=="string"&&typeof v!=="number")return false;
+    if(f.type==="number")return String(v).trim()!==""&&Number.isFinite(+v)&&+v>=f.min&&+v<=f.max&&(f.step!==1||Number.isInteger(+v));
+    if(f.type==="date")return typeof v==="string"&&/^2027-\d{2}-\d{2}$/.test(v)&&isoDay(localDate(v))===v;
+    if(f.type==="select")return f.options.includes(v);
+    return typeof v==="string"&&v.length<=10000&&(f.optional||v.trim().length>0);
+   });
+  });
+ });
+}
+let data=seed(), locked=false;
+try{
+ const previous=localStorage.getItem(storageKey);
+ if(previous){const parsed=JSON.parse(previous);if(!validBackup(parsed))throw Error();data=parsed;}
+}catch{locked=true;$("storage-warning").textContent="O armazenamento está indisponível ou a cópia salva precisa de recuperação. Você pode exportar os dados desta sessão ou restaurar um backup."}
+function persist(){
+ if(locked)return;
+ try{localStorage.setItem(storageKey,JSON.stringify(data))}
+ catch{$("storage-warning").textContent="O navegador não conseguiu salvar. Exporte os dados antes de fechar."}
+}
+function toast(s){$("toast").textContent=s;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$("toast").textContent="",2600)}
+function button(action,label,section="",id="",primary=false){
+ return `<button type="button" data-action="${action}" data-section="${section}" data-id="${escapeHtml(id)}" class="${primary?"primary":""}">${escapeHtml(label)}</button>`;
+}
+function card(title,value,caption,color,progress=null){
+ return `<article class="card" style="--accent:${color}"><small>${escapeHtml(title)}</small><strong>${escapeHtml(value)}</strong>${progress===null?"":`<progress aria-label="${escapeHtml(title)}" value="${progress}" max="100"></progress>`}<div class="meta">${escapeHtml(caption)}</div></article>`;
+}
+function chip(project){return `<span class="chip ${project===groups[2]?"shop":project===groups[1]?"short":""}">${escapeHtml(project)}</span>`}
+const routine=["Folga","Gravação em lote","Edição, capa e título","Publicação e pedidos","Roteiro e produção do ateliê","Métricas e planejamento","Bastidores e agendamento"];
+function weeksInMonth(){
+ const first=new Date(2027,month,1,12);
+ const start=addDays(first,-(first.getDay()+6)%7);
+ const result=[];
+ for(let d=start;d<=new Date(2027,month+1,0,12);d=addDays(d,7)){
+  const days=Array.from({length:7},(_,i)=>addDays(d,i)).filter(t=>t.getMonth()===month);
+  if(days.length)result.push(days);
+ }
+ return result;
+}
+function agenda(){
+ const rows=byMonth(data.tasks), done=rows.filter(r=>r.stage==="Publicado").length;
+ const cards=groups.map((g,i)=>{const items=rows.filter(r=>r.project===g);const n=items.filter(r=>r.stage==="Publicado").length;return card(g,n+" / "+items.length,"publicados no mês",["var(--wine)","var(--gold)","var(--teal)"][i],items.length?100*n/items.length:0)}).join("");
+ const weeks=weeksInMonth();week=Math.min(week,weeks.length-1);
+ const options=weeks.map((days,i)=>`<option value="${i}" ${i===week?"selected":""}>${dateText(isoDay(days[0]))} a ${dateText(isoDay(days.at(-1)))}</option>`).join("");
+ const days=weeks[week].map(day=>{
+  const ds=isoDay(day), items=rows.filter(r=>r.date===ds);
+  const dayTasks=items.map(r=>`<div class="task"><label><input type="checkbox" data-check="${escapeHtml(r.id)}" ${r.stage==="Publicado"?"checked":""}><span class="${r.stage==="Publicado"?"done":""}">${escapeHtml(r.title)} <span class="meta">${escapeHtml(r.stage)}</span></span></label>${chip(r.project)}${button("edit","Editar","tasks",r.id)}</div>`).join("");
+  return `<section class="day"><div class="dayhead"><span class="date">${dateText(ds)}</span>${titleCase(day.toLocaleString("pt-BR",{weekday:"long"}))}</div><div class="meta">${ds<"2027-01-04"?"Pausa de início de ano":routine[day.getDay()]}</div>${dayTasks}</section>`;
+ }).join("");
+ return `<div class="cards">${cards}${card("Progresso geral",(rows.length?Math.round(done/rows.length*100):0)+"%",done+" de "+rows.length+" entregas","var(--wine)")}</div><div class="spread"><h2>Agenda da semana</h2><div class="row"><select id="week" aria-label="Semana">${options}</select>${button("add","Nova entrega","tasks","",true)}</div></div><div class="board"><div class="panel days">${days}</div><aside class="panel side"><div class="kicker">Rotina do ateliê</div><h2>Ritmo da semana</h2><p>Segunda a sexta, das <b>13h às 19h</b>. Gravação na segunda e edição na terça deixam o vídeo pronto para quarta.</p><p>Planeje até quatro horas em cada dia de fim de semana. Reserve um dia inteiro de folga a cada duas semanas.</p><p class="meta">Distribuição de referência<br>60% YouTube · 25% perfil pessoal · 15% Casa Vento</p></aside></div>`;
+}
+function list(section,rows){
+ if(!rows.length)return '<p class="empty">Nenhum registro por aqui ainda.</p>';
+ return rows.map(r=>{
+  let heading=r.title||r.profile||"",detail="";
+  if(section==="ideas")detail=r.note;
+  if(section==="stock")detail=r.count+" un. disponíveis"+(r.price!==""?" · "+currency(r.price):"")+(r.note?" · "+r.note:"");
+  if(section==="orders")detail=dateText(r.date)+" · "+r.count+" un. · "+r.stage+(r.note?" · "+r.note:"");
+  if(section==="metrics")detail=dateText(r.date)+" · "+r.audience+" inscritos/seguidores · "+r.views+" visualizações"+(r.profile==="YouTube"&&r.hours!==""?" · "+r.hours+" h públicas":"");
+  if(section==="cash")detail=dateText(r.date)+" · "+r.project+" · "+r.kind+" · "+currency(r.amount);
+  return `<article class="record"><div class="summary"><b>${escapeHtml(heading)}</b> ${section==="ideas"?chip(r.project):""}<p class="meta">${escapeHtml(detail)}</p></div><div class="actions">${section==="ideas"?button("schedule","Agendar","ideas",r.id):""}${button("edit","Editar",section,r.id)}${button("remove","Excluir",section,r.id)}</div></article>`;
+ }).join("");
+}
+function sectionBox(section,title,rows,addLabel){
+ return `<section class="panel"><div class="spread"><h2>${title}</h2>${button("add",addLabel,section,"",true)}</div><div class="split">${list(section,rows)}</div></section>`;
+}
+function indicators(){
+ const end=monthKey()+"-31";
+ const history=sortByDate(data.metrics.filter(r=>r.profile==="YouTube"&&r.date<=end));
+ const latest=history.at(-1), hours=history.filter(r=>r.hours!=="").at(-1);
+ return `<div class="cards">${card("Inscritos no YouTube",latest?latest.audience:"—","Meta do projeto · 1.000","var(--wine)",latest?Math.min(100,latest.audience/10):0)}${card("Horas públicas válidas",hours?hours.hours:"—","Meta do projeto · 4.000 h","var(--gold)",hours?Math.min(100,hours.hours/40):0)}</div><p class="meta">Os cartões usam a última medição disponível até o fim do mês. Registre as horas válidas informadas pelo YouTube Studio.</p>${sectionBox("metrics","Medições do mês",sortByDate(byMonth(data.metrics)).reverse(),"Registrar medição")}`;
+}
+function finance(){
+ const rows=byMonth(data.cash),total=k=>rows.filter(r=>r.kind===k).reduce((s,r)=>s+Math.round(Number(r.amount)*100),0)/100;
+ const incoming=total("Receita"),outgoing=total("Despesa");
+ return `<div class="cards">${card("Receitas",currency(incoming),"no mês selecionado","var(--teal)")}${card("Despesas",currency(outgoing),"no mês selecionado","var(--gold)")}${card("Saldo do mês",currency(incoming-outgoing),"receitas menos despesas","var(--wine)")}</div>${sectionBox("cash","Movimentações",sortByDate(rows).reverse(),"Novo lançamento")}`;
+}
+function render(){
+ $("tabs").innerHTML=tabs.map(t=>`<button type="button" ${current===t?'aria-current="page"':""} data-tab="${t}">${t}</button>`).join("");
+ $("hero-sub").textContent=titleCase(months[month])+" · Planejamento de conteúdo e gestão do ateliê";
+ const views=[agenda,()=>sectionBox("ideas","Banco de pautas",data.ideas,"Nova pauta"),indicators,()=>sectionBox("stock","Estoque de peças",data.stock,"Cadastrar peça")+sectionBox("orders","Pedidos do mês",sortByDate(byMonth(data.orders)).reverse(),"Novo pedido")+'<p class="meta">Atualize o estoque e registre o recebimento no financeiro quando concluir uma venda.</p>',finance];
+ $("view").innerHTML=views[tabs.indexOf(current)]();
+}
+function edit(section,record={},editId=null){
+ const schema=fields[section];$("dialog-title").textContent=(editId?"Editar ":"Adicionar ")+labels[section];
+ $("fields").innerHTML=schema.map(f=>{
+  const value=record[f.key]??(f.type==="date"?monthDefault():"");
+  const attrs=`name="${f.key}" ${f.optional?"":"required"}`;
+  let control;
+  if(f.type==="select")control=`<select ${attrs}>${f.options.map(o=>`<option ${o===value?"selected":""}>${escapeHtml(o)}</option>`).join("")}</select>`;
+  else if(f.type==="textarea")control=`<textarea ${attrs} maxlength="10000">${escapeHtml(value)}</textarea>`;
+  else control=`<input ${attrs} type="${f.type}" value="${escapeHtml(value)}" maxlength="250" ${["min","max","step"].filter(k=>f[k]!==undefined).map(k=>k+'="'+f[k]+'"').join(" ")}>`;
+  return `<label>${escapeHtml(f.label)}${f.optional?" (opcional)":""}${control}</label>`;
+ }).join("");
+ const form=$("form");
+ if(editId)$("fields").insertAdjacentHTML("beforeend",button("delete-in-editor","Excluir "+labels[section],section,editId));
+ saveForm=()=>{
+  const values=Object.fromEntries(new FormData(form));for(const k of Object.keys(values))values[k]=values[k].trim();
+  for(const f of schema)if(!f.optional&&!values[f.key]){toast("Preencha "+f.label.toLowerCase()+".");return}
+  const next={...values,id:editId||uid()};if(editId){const pos=data[section].findIndex(r=>r.id===editId);data[section][pos]=next}else data[section].push(next);
+  if(section==="tasks"){const d=localDate(next.date);month=d.getMonth();$("month").value=month;week=weeksInMonth().findIndex(w=>w.some(v=>isoDay(v)===next.date));current=tabs[0]}
+  persist();$("editor").close();render();toast("Registro salvo.");
+ };
+ $("editor").showModal();
+}
+document.addEventListener("click",e=>{
+ const tab=e.target.closest("[data-tab]");if(tab){current=tab.dataset.tab;render();document.querySelector('[aria-current="page"]').focus();return}
+ const btn=e.target.closest("[data-action]");if(!btn)return;
+ const {action,section,id}=btn.dataset;
+ const item=data[section]?.find(r=>r.id===id);
+ if(action==="add")edit(section);
+ if(action==="edit"&&item)edit(section,item,id);
+ if(action==="schedule"&&item)edit("tasks",{title:item.title,project:item.project,note:item.note});
+ if(["remove","delete-in-editor"].includes(action)&&item&&confirm("Excluir este registro?")){
+  data[section]=data[section].filter(r=>r.id!==id);persist();if($("editor").open)$("editor").close();render();toast("Registro excluído.");
+ }
+});
+document.addEventListener("change",e=>{
+ if(e.target.id==="month"){month=Number(e.target.value);week=month===0?1:0;render()}
+ if(e.target.id==="week"){week=Number(e.target.value);render()}
+ if(e.target.dataset.check){const task=data.tasks.find(r=>r.id===e.target.dataset.check);task.stage=e.target.checked?"Publicado":"Pauta";persist();render();const toggle=[...$("view").querySelectorAll("[data-check]")].find(c=>c.dataset.check===task.id);toggle?.focus()}
+});
+$("cancel").onclick=()=>$("editor").close();
+$("form").onsubmit=e=>{e.preventDefault();saveForm()};
+$("backup").onclick=()=>{
+ const file=new Blob([JSON.stringify(data,null,2)],{type:"application/json"}),url=URL.createObjectURL(file),a=document.createElement("a");
+ a.download="central-criativa-2027.json";a.href=url;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+$("restore").onclick=()=>$("file").click();
+$("file").onchange=async e=>{
+ const file=e.target.files[0];if(!file)return;
+ try{
+  if(file.size>32*1024*1024)throw Error();
+  const parsed=JSON.parse(await file.text());if(!validBackup(parsed))throw Error();
+  if(confirm("Substituir os dados deste navegador pelos dados da cópia selecionada?")){data=parsed;locked=false;$("storage-warning").textContent="";persist();render();toast("Cópia restaurada.")}
+ }catch{toast("Arquivo inválido. Selecione uma cópia exportada pela central.")}
+ finally{e.target.value=""}
+};
+$("month").innerHTML=months.map((m,i)=>`<option value="${i}">${titleCase(m)} 2027</option>`).join("");
+$("month").value=month;
+week=stamp.getFullYear()===2027?Math.max(0,weeksInMonth().findIndex(w=>w.some(d=>isoDay(d)===isoDay(stamp)))):1;
+render();
+</script></body></html>
